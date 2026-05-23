@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Map Explorer Lab</string>
+    <string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">YOUR_API_KEY_HERE</string>
+    <string name="gps_network_error">Le service de localisation est désactivé.</string>
+    <string name="enable_gps_prompt">Voulez-vous activer le GPS ?</string>
+    <string name="positive_btn">Oui</string>
+    <string name="negative_btn">Non</string>
+</resources>

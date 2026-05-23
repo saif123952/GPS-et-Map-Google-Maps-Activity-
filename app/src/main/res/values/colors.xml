@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_map_theme">#1A237E</color>
+    <color name="accent_map_color">#FFD600</color>
+    <color name="status_bar_map">#000051</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
